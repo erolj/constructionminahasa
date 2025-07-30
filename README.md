@@ -11,7 +11,7 @@
 ### Alternatif A
 
 ```
-docker run -d --name maintenanceminahasa --restart unless-stopped -p 8080:80 ghcr.io/erolj/maintenanceminahasa:latest
+docker run -d --name maintenanceminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/maintenanceminahasa:latest
 ```
 
 ### Alternatif B
@@ -30,7 +30,7 @@ docker compose up -d
 docker pull ghcr.io/erolj/maintenanceminahasa:latest
 docker kill maintenanceminahasa
 docker rm maintenanceminahasa
-docker run -d --name maintenanceminahasa --restart unless-stopped -p 8080:80 ghcr.io/erolj/maintenanceminahasa:latest
+docker run -d --name maintenanceminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/maintenanceminahasa:latest
 ```
 
 ### Alternatif B

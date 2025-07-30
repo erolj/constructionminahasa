@@ -3,7 +3,7 @@ services:
     image: ghcr.io/erolj/parkedns:latest
     container_name: parkedns
     ports:
-      - "8880:80"
+      - "8881:80"
     restart: unless-stopped
     # If you need to mount volumes for logs or additional files
     # volumes:
