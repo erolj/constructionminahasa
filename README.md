@@ -3,7 +3,7 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/imgs/under-construction.png" />
+  <img src="assets/imgs/minahasa.png" />
 </p>
 
 ## Install
@@ -17,7 +17,7 @@ docker run -d --name parkedns --restart unless-stopped -p 8080:80 ghcr.io/erolj/
 ### Alternatif B
 
 ```
-git clone https://github.com/erolj/parkedns.git
+git clone https://github.com/erolj/maintenanceminahasa.git
 cd parkedns
 docker compose up -d
 ```
@@ -27,17 +27,17 @@ docker compose up -d
 ### Alternatif A
 
 ```
-docker pull ghcr.io/erolj/parkedns:latest
-docker kill parkedns
-docker rm parkedns
-docker run -d --name parkedns --restart unless-stopped -p 8080:80 ghcr.io/erolj/parkedns:latest
+docker pull ghcr.io/erolj/maintenanceminahasa:latest
+docker kill maintenanceminahasa
+docker rm maintenanceminahasa
+docker run -d --name maintenanceminahasa --restart unless-stopped -p 8080:80 ghcr.io/erolj/maintenanceminahasa:latest
 ```
 
 ### Alternatif B
 
 ```
 git pull
-docker kill parkedns
-docker rm parkedns
+docker kill maintenanceminahasa
+docker rm maintenanceminahasa
 docker compose up -d
 ```
