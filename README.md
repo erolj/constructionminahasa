@@ -1,4 +1,4 @@
-# PARKEDNS
+# MAINTENANCE-MINAHASA
 
 ## Preview
 
@@ -11,14 +11,14 @@
 ### Alternatif A
 
 ```
-docker run -d --name parkedns --restart unless-stopped -p 8080:80 ghcr.io/erolj/parkedns:latest
+docker run -d --name maintenanceminahasa --restart unless-stopped -p 8080:80 ghcr.io/erolj/maintenanceminahasa:latest
 ```
 
 ### Alternatif B
 
 ```
 git clone https://github.com/erolj/maintenanceminahasa.git
-cd parkedns
+cd maintenanceminahasa
 docker compose up -d
 ```
 
