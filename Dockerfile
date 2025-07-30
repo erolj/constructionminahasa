@@ -5,7 +5,7 @@ COPY *.html /usr/share/nginx/html/
 COPY /assets/ /usr/share/nginx/html/assets/
 
 # Expose port 80
-EXPOSE 8880
+EXPOSE 8881
 
 # Set proper permissions
 RUN chmod 644 /usr/share/nginx/html/index.html
