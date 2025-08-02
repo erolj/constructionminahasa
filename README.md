@@ -1,4 +1,4 @@
-# MAINTENANCE-MINAHASA
+# CONSTRUCTION-MINAHASA
 
 ## Preview
 
@@ -11,14 +11,14 @@
 ### Alternatif A
 
 ```
-docker run -d --name maintenanceminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/maintenanceminahasa:latest
+docker run -d --name constructionminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/constructionminahasa:latest
 ```
 
 ### Alternatif B
 
 ```
-git clone https://github.com/erolj/maintenanceminahasa.git
-cd maintenanceminahasa
+git clone https://github.com/erolj/constructionminahasa.git
+cd constructionminahasa
 docker compose up -d
 ```
 
@@ -27,17 +27,17 @@ docker compose up -d
 ### Alternatif A
 
 ```
-docker pull ghcr.io/erolj/maintenanceminahasa:latest
-docker kill maintenanceminahasa
-docker rm maintenanceminahasa
-docker run -d --name maintenanceminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/maintenanceminahasa:latest
+docker pull ghcr.io/erolj/constructionminahasa:latest
+docker kill constructionminahasa
+docker rm constructionminahasa
+docker run -d --name constructionminahasa --restart unless-stopped -p 8881:80 ghcr.io/erolj/constructionminahasa:latest
 ```
 
 ### Alternatif B
 
 ```
 git pull
-docker kill maintenanceminahasa
-docker rm maintenanceminahasa
+docker kill constructionminahasa
+docker rm constructionminahasa
 docker compose up -d
 ```

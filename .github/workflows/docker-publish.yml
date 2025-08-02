@@ -28,4 +28,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/erolj/maintenanceminahasa:latest
+          tags: ghcr.io/erolj/constructionminahasa:latest

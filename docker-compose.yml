@@ -1,7 +1,7 @@
 services:
-  parkedns:
-    image: ghcr.io/erolj/parkedns:latest
-    container_name: parkedns
+  constructionminahasa:
+    image: ghcr.io/erolj/constructionminahasa:latest
+    container_name: constructionminahasa
     ports:
       - "8881:80"
     restart: unless-stopped
